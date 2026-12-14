@@ -1,0 +1,11 @@
+{
+    "name": "AturToko",
+    "short_name": "AturToko",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#3F51B5",
+    "description": "Aplikasi Manajemen Penempatan Karyawan Toko",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false
+}
